@@ -1,0 +1,1 @@
+# The-Daily-Run-Line-HR-Power-Index-13.0
